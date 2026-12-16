@@ -43,7 +43,7 @@ print(ob1 < ob2)
 ```
 
 ## Output
-![alt text](method_overriding.png)
+![alt text](operator_It.png)
 
 ## Result
 Thus, the Python program demonstrating operator overloading for the less than (<) operator was executed successfully and the output was verified.
